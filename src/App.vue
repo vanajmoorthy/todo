@@ -1,5 +1,5 @@
 <template>
-    <div id="app">
+    <div>
         <h1>Just a completely unstyled Todo List</h1>
         <form @submit.prevent="addNewTodo()">
             <input v-model="todo" placeholder="Add new todo" />
